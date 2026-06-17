@@ -6,7 +6,7 @@ const storyItems = [
     subtitle: 'De l\'Océan à l\'Assiette',
     description:
       'Chaque matin, nos pêcheurs rapportent les prises les plus fraîches des eaux chaudes de l\'océan Indien. Homards succulents, crevettes dodues et poissons pêchés à la ligne — nous sélectionnons uniquement le meilleur pour nos convives.',
-    image: 'https://images.unsplash.com/photo-1579632652767-4abcab5bbad9?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80',
     reverse: false,
   },
   {

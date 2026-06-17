@@ -30,12 +30,12 @@ const images = [
     span: '',
   },
   {
-    src: 'https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?w=600&q=80',
+    src: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80',
     alt: 'Coucher de soleil vue océan',
     span: '',
   },
   {
-    src: 'https://images.unsplash.com/photo-1579632652767-4abcab5bbad9?w=600&q=80',
+    src: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=600&q=80',
     alt: 'Homard frais',
     span: 'row-span-2',
   },
